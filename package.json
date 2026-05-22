@@ -1,0 +1,8 @@
+{
+  "name": "hyka-solutions-website",
+  "version": "1.0.0",
+  "description": "Hyka Solutions premium corporate portal",
+  "scripts": {
+    "dev": "npx http-server -p 8080"
+  }
+}

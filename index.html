@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hyka Solutions | Premium Software Engineering & Cognitive AI Systems</title>
+    <meta name="description" content="Hyka Solutions delivers bleeding-edge software engineering, custom enterprise cloud architectures, and bespoke AI/ML integrations for forward-thinking enterprises.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Styling stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="dark-theme">
+    <!-- Interactive Background Canvas -->
+    <canvas id="particles-canvas"></canvas>
+
+    <!-- Header Navigation -->
+    <header class="main-header" id="main-header">
+        <div class="container header-container">
+            <a href="#home" class="logo" id="header-logo">
+                <span class="logo-accent">Hyka</span> Solutions
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-links">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <a href="#contact" class="btn btn-primary btn-sm btn-header">Start a Project</a>
+                <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Toggle Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN INTERACTIVE PAGES CONTAINER -->
+    <main id="main-content">
+        
+        <!-- SECTION 1: HOME (HERO) -->
+        <section id="home" class="page-section hero-section active-view">
+            <div class="container hero-container">
+                <div class="hero-content fade-up-init">
+                    <div class="badge glow-purple">Now Powering Enterprise AI</div>
+                    <h1 class="hero-title">Architecting the <span class="text-gradient">Next Generation</span> of Digital Systems</h1>
+                    <p class="hero-subtitle">We design and engineer bespoke enterprise software platforms, cloud ecosystems, and cognitive intelligence systems to propel forward-thinking global businesses.</p>
+                    <div class="hero-actions">
+                        <a href="#services" class="btn btn-primary">Our Expertise</a>
+                        <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+                    </div>
+                    <div class="hero-stats-mini">
+                        <div class="stat-mini">
+                            <span class="stat-mini-num">99.9%</span>
+                            <span class="stat-mini-label">Uptime Architecture</span>
+                        </div>
+                        <div class="stat-mini-divider"></div>
+                        <div class="stat-mini">
+                            <span class="stat-mini-num">10x</span>
+                            <span class="stat-mini-label">Scaling Efficiency</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-visual fade-up-init">
+                    <div class="visual-wrapper glassmorphic">
+                        <div class="window-header">
+                            <div class="window-dot red"></div>
+                            <div class="window-dot yellow"></div>
+                            <div class="window-dot green"></div>
+                            <div class="window-title">hyka-solutions-console</div>
+                        </div>
+                        <div class="window-body">
+                            <img src="hero_illustration.png" alt="Futuristic Technology Dashboard Visual" class="hero-image">
+                        </div>
+                    </div>
+                    <div class="glow-orb orb-cyan"></div>
+                    <div class="glow-orb orb-purple"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 2: SERVICES -->
+        <section id="services" class="page-section section-padding">
+            <div class="container">
+                <div class="section-header text-center">
+                    <div class="badge glow-cyan">What We Do</div>
+                    <h2 class="section-title">Core Capabilities & Services</h2>
+                    <p class="section-subtitle">Bleeding-edge technology combined with unparalleled software engineering standards to drive robust digital ecosystems.</p>
+                </div>
+                
+                <div class="services-grid">
+                    <!-- Service 1: Custom Software Engineering -->
+                    <div class="service-card glassmorphic scroll-reveal">
+                        <div class="service-icon-box cyan-glow">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="service-icon"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+                        </div>
+                        <h3 class="service-card-title">Custom Software Engineering</h3>
+                        <p class="service-card-desc">Robust, highly performant, and maintainable software systems engineered using modern language stacks and robust database models.</p>
+                        <ul class="service-features">
+                            <li><span class="bullet cyan">&#9670;</span> Scalable Web Platforms</li>
+                            <li><span class="bullet cyan">&#9670;</span> Microservices & Web APIs</li>
+                            <li><span class="bullet cyan">&#9670;</span> High-Throughput Processing</li>
+                        </ul>
+                    </div>
+
+                    <!-- Service 2: Cognitive AI & Machine Learning -->
+                    <div class="service-card glassmorphic scroll-reveal">
+                        <div class="service-icon-box purple-glow">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="service-icon"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"></path><path d="M12 6v12"></path><path d="M8 10h8"></path><path d="M8 14h8"></path></svg>
+                        </div>
+                        <h3 class="service-card-title">Cognitive AI & Machine Learning</h3>
+                        <p class="service-card-desc">Infusing cognitive capabilities, predictive analytics, and automated decision-making engines into enterprise systems.</p>
+                        <ul class="service-features">
+                            <li><span class="bullet purple">&#9670;</span> Customized NLP & LLMs</li>
+                            <li><span class="bullet purple">&#9670;</span> Predictive Modeling</li>
+                            <li><span class="bullet purple">&#9670;</span> Neural Network Integrations</li>
+                        </ul>
+                    </div>
+
+                    <!-- Service 3: Cloud Infrastructure & DevOps -->
+                    <div class="service-card glassmorphic scroll-reveal">
+                        <div class="service-icon-box pink-glow">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="service-icon"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path></svg>
+                        </div>
+                        <h3 class="service-card-title">Cloud Infrastructure & DevOps</h3>
+                        <p class="service-card-desc">Architecting highly resilient, auto-scaling, and secure cloud environments with robust CI/CD automation pipelines.</p>
+                        <ul class="service-features">
+                            <li><span class="bullet pink">&#9670;</span> Multi-Cloud Orchestration</li>
+                            <li><span class="bullet pink">&#9670;</span> Infrastructure as Code (IaC)</li>
+                            <li><span class="bullet pink">&#9670;</span> Continuous Automation</li>
+                        </ul>
+                    </div>
+
+                    <!-- Service 4: Enterprise Cybersecurity -->
+                    <div class="service-card glassmorphic scroll-reveal">
+                        <div class="service-icon-box cyan-glow">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="service-icon"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+                        </div>
+                        <h3 class="service-card-title">Enterprise Cybersecurity</h3>
+                        <p class="service-card-desc">Zero-trust architecture strategies, advanced encryption standards, and threat prevention setups that secure business assets.</p>
+                        <ul class="service-features">
+                            <li><span class="bullet cyan">&#9670;</span> Penetration Audits</li>
+                            <li><span class="bullet cyan">&#9670;</span> Identity Access (IAM)</li>
+                            <li><span class="bullet cyan">&#9670;</span> End-to-End Encryption</li>
+                        </ul>
+                    </div>
+
+                    <!-- Service 5: Premium UI/UX Design -->
+                    <div class="service-card glassmorphic scroll-reveal">
+                        <div class="service-icon-box purple-glow">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="service-icon"><path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z"></path><path d="M12 6C8.68629 6 6 8.68629 6 12C6 15.3137 8.68629 18 12 18C15.3137 18 18 15.3137 18 12"></path><path d="M12 10C10.8954 10 10 10.8954 10 12C10 13.1046 10.8954 14 12 14C13.1046 14 14 13.1046 14 12"></path></svg>
+                        </div>
+                        <h3 class="service-card-title">Premium UI/UX Design</h3>
+                        <p class="service-card-desc">High-fidelity user interfaces combined with smooth, intuitive micro-animations and seamless user journeys.</p>
+                        <ul class="service-features">
+                            <li><span class="bullet purple">&#9670;</span> Interactive Prototypes</li>
+                            <li><span class="bullet purple">&#9670;</span> Design Systems Setup</li>
+                            <li><span class="bullet purple">&#9670;</span> Full Accessibility Standards</li>
+                        </ul>
+                    </div>
+
+                    <!-- Service 6: Digital Transformation -->
+                    <div class="service-card glassmorphic scroll-reveal">
+                        <div class="service-icon-box pink-glow">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="service-icon"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline><polyline points="17 6 23 6 23 12"></polyline></svg>
+                        </div>
+                        <h3 class="service-card-title">Strategic IT Consulting</h3>
+                        <p class="service-card-desc">Modernizing legacy systems, evaluating stack bottlenecks, and engineering high-impact digital roadmaps.</p>
+                        <ul class="service-features">
+                            <li><span class="bullet pink">&#9670;</span> Legacy System Audits</li>
+                            <li><span class="bullet pink">&#9670;</span> Tech Stack Evaluation</li>
+                            <li><span class="bullet pink">&#9670;</span> Architectural Strategy</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 3: ABOUT -->
+        <section id="about" class="page-section section-padding bg-darker-section">
+            <div class="container about-container">
+                <div class="about-content scroll-reveal">
+                    <div class="badge glow-purple">Who We Are</div>
+                    <h2 class="section-title">We Deliver Architectural Excellence</h2>
+                    <p class="section-desc">At Hyka Solutions, we operate at the intersection of absolute engineering craftsmanship and transformative innovation. We are a specialized team of computer scientists, systems architects, and designers focused on solving complex operational challenges with modern web technologies and custom cognitive platforms.</p>
+                    <p class="section-desc">Our design philosophy is anchored on three core pillars: unwavering scalability, elegant simplicity, and zero-compromise security. We don't just build software—we engineer critical digital infrastructures that allow enterprises to lead their fields.</p>
+                    
+                    <div class="principles-list">
+                        <div class="principle-item">
+                            <div class="principle-bullet purple-bg"></div>
+                            <div>
+                                <h4 class="principle-name">Quality Over Compromise</h4>
+                                <p class="principle-desc">Clean, optimized code built for long-term scalability and painless maintainability.</p>
+                            </div>
+                        </div>
+                        <div class="principle-item">
+                            <div class="principle-bullet cyan-bg"></div>
+                            <div>
+                                <h4 class="principle-name">True Collaborative Partnership</h4>
+                                <p class="principle-desc">We integrate deep into our clients' business goals to ensure maximum technical alignment.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-stats scroll-reveal">
+                    <div class="stats-grid">
+                        <div class="stat-card glassmorphic">
+                            <span class="stat-number" data-target="250">0</span><span class="stat-plus">+</span>
+                            <span class="stat-label">Projects Deployed</span>
+                        </div>
+                        <div class="stat-card glassmorphic">
+                            <span class="stat-number" data-target="99">0</span><span class="stat-decimal">.8</span><span class="stat-plus">%</span>
+                            <span class="stat-label">Server Uptime Achieved</span>
+                        </div>
+                        <div class="stat-card glassmorphic">
+                            <span class="stat-number" data-target="50">0</span><span class="stat-plus">+</span>
+                            <span class="stat-label">Engineering Experts</span>
+                        </div>
+                        <div class="stat-card glassmorphic">
+                            <span class="stat-number" data-target="15">0</span><span class="stat-plus">+</span>
+                            <span class="stat-label">Tech Innovations Awards</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 4: CONTACT -->
+        <section id="contact" class="page-section section-padding">
+            <div class="container contact-container">
+                <div class="contact-info scroll-reveal">
+                    <div class="badge glow-cyan">Contact Us</div>
+                    <h2 class="section-title">Let's Build Something Exceptional Together</h2>
+                    <p class="section-subtitle">Have a vision or a complex system challenge? Get in touch with our solutions engineering team. We are ready to translate your goals into performant architectures.</p>
+                    
+                    <div class="contact-details">
+                        <!-- Contact Detail Card 1: Email -->
+                        <div class="detail-card glassmorphic">
+                            <div class="detail-icon cyan-bg">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="info-icon"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                            </div>
+                            <div>
+                                <h4 class="detail-title">Electronic Mail</h4>
+                                <a href="mailto:contact@hykasolutions.software" class="detail-link">contact@hykasolutions.software</a>
+                            </div>
+                        </div>
+
+                        <!-- Contact Detail Card 2: Hours -->
+                        <div class="detail-card glassmorphic">
+                            <div class="detail-icon purple-bg">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="info-icon"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                            </div>
+                            <div>
+                                <h4 class="detail-title">Operations Schedule</h4>
+                                <p class="detail-value">Monday – Friday: 09:00 AM – 06:00 PM EST</p>
+                            </div>
+                        </div>
+
+                        <!-- Contact Detail Card 3: HQ -->
+                        <div class="detail-card glassmorphic">
+                            <div class="detail-icon pink-bg">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="info-icon"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                            </div>
+                            <div>
+                                <h4 class="detail-title">HQ Location</h4>
+                                <p class="detail-value">Tech Plaza Corporate Center, Suite 800, Boston, MA</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper scroll-reveal">
+                    <div class="form-card glassmorphic">
+                        <h3 class="form-title">Consultation Request</h3>
+                        <p class="form-desc">Provide your information below to trigger an immediate discovery call.</p>
+                        
+                        <form id="consultation-form" novalidate>
+                            <div class="input-group">
+                                <input type="text" id="form-name" required placeholder=" ">
+                                <label for="form-name">Full Name</label>
+                                <span class="input-focus-line"></span>
+                                <span class="error-msg">Name is required</span>
+                            </div>
+
+                            <div class="input-group">
+                                <input type="email" id="form-email" required placeholder=" ">
+                                <label for="form-email">Email Address</label>
+                                <span class="input-focus-line"></span>
+                                <span class="error-msg">Please enter a valid email address</span>
+                            </div>
+
+                            <div class="input-group">
+                                <select id="form-service" required>
+                                    <option value="" disabled selected hidden></option>
+                                    <option value="custom-software">Custom Software Engineering</option>
+                                    <option value="cognitive-ai">Cognitive AI & Machine Learning</option>
+                                    <option value="cloud-devops">Cloud Infrastructure & DevOps</option>
+                                    <option value="cybersecurity">Enterprise Cybersecurity</option>
+                                    <option value="uiux-design">Premium UI/UX Digital Design</option>
+                                    <option value="other">General Partnership Inquiry</option>
+                                </select>
+                                <label for="form-service" class="select-label">Target Capability</label>
+                                <span class="input-focus-line"></span>
+                                <span class="error-msg">Please select a service option</span>
+                            </div>
+
+                            <div class="input-group">
+                                <textarea id="form-message" required placeholder=" " rows="4"></textarea>
+                                <label for="form-message">Project Parameters & Details</label>
+                                <span class="input-focus-line"></span>
+                                <span class="error-msg">Details are required</span>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-full-width" id="form-submit-btn">
+                                <span class="btn-text">Transmit Request</span>
+                                <div class="spinner hide"></div>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FLOATING ROUTED PANELS (FOR PRIVACY POLICY & TERMS OF SERVICE SPA VIEWS) -->
+    <div id="dynamic-overlay-pane" class="dynamic-overlay-pane">
+        <div class="container overlay-content-container glassmorphic">
+            <button class="overlay-close-btn" id="overlay-close-btn" aria-label="Close details">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="close-icon"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                Back to Site
+            </button>
+            
+            <!-- PRIVACY POLICY CONTENT VIEW -->
+            <div id="privacy-content" class="routed-content hide">
+                <div class="badge glow-cyan">Legal Framework</div>
+                <h1 class="overlay-title">Privacy Protection Policy</h1>
+                <p class="overlay-meta">Last Updated: May 22, 2026</p>
+                <div class="overlay-body">
+                    <p>At Hyka Solutions, safeguarding your personal, transactional, and computational data is of primary importance. This Privacy Policy details the exact pathways, mechanisms, and security structures we utilize to process data collected across our corporate domain and web servers.</p>
+                    
+                    <h3>1. Data Classification and Collection Mechanisms</h3>
+                    <p>We capture operational metrics and user inputs through different interactions on our platforms. This encompasses:</p>
+                    <ul>
+                        <li><strong>Voluntary User Submissions:</strong> Form inputs such as full names, email headers (such as contacts directed to our communications channel <a href="mailto:contact@hykasolutions.software">contact@hykasolutions.software</a>), and system scopes.</li>
+                        <li><strong>Automated Telemetry:</strong> Log data including network endpoints (IP parameters), browser configurations, referring domains, and duration indices.</li>
+                        <li><strong>Analytical Cookies:</strong> Micro-data payloads utilized to refine spatial display configurations and evaluate web asset performance.</li>
+                    </ul>
+
+                    <h3>2. Operational Use of Gathered Metrics</h3>
+                    <p>All information managed by Hyka Solutions is strictly leveraged to maintain functional delivery, specifically:</p>
+                    <ul>
+                        <li>Initiating response mechanisms for technical integration consultations.</li>
+                        <li>Enhancing page architectures, optimizing dynamic elements, and security monitoring.</li>
+                        <li>Enforcing safety practices to detect and mitigate malicious network activities.</li>
+                    </ul>
+
+                    <h3>3. Safeguarding Architecture and Encryption</h3>
+                    <p>Hyka Solutions implements a zero-trust structural architecture. All personal metrics and communications are encrypted in transit using cryptographic protocols (TLS 1.3) and kept resting behind firewalls. Access is strictly audited and limited through custom IAM permissions.</p>
+
+                    <h3>4. Third-Party Interfaces</h3>
+                    <p>We do not trade, sell, or rent your identity identifiers or operational logs. Third-party integrations are exclusively authorized to execute technical backend operations on our behalf (e.g. data processing pipelines) under strict non-disclosure obligations.</p>
+
+                    <h3>5. Policy Amendments</h3>
+                    <p>Hyka Solutions retains the right to refine or alter this Privacy Policy as our services scale or regulatory standards shift. Active notifications will be posted directly within this portal upon any notable adjustments.</p>
+
+                    <h3>6. Communication & Inquiries</h3>
+                    <p>For detailed inquiries regarding our encryption protocols, security policies, or automated log management systems, contact our security officer at <a href="mailto:contact@hykasolutions.software">contact@hykasolutions.software</a>.</p>
+                </div>
+            </div>
+
+            <!-- TERMS OF SERVICE CONTENT VIEW -->
+            <div id="terms-content" class="routed-content hide">
+                <div class="badge glow-purple">Legal Framework</div>
+                <h1 class="overlay-title">Terms of Service</h1>
+                <p class="overlay-meta">Last Updated: May 22, 2026</p>
+                <div class="overlay-body">
+                    <p>Welcome to the web platforms of Hyka Solutions. By accessing, routing, or interacting with our digital assets, you explicitly agree to align with and be bound by the subsequent Terms of Service. If you do not accept these terms, you are requested to terminate access immediately.</p>
+                    
+                    <h3>1. Authorized Computational Use</h3>
+                    <p>Our online platforms serve as technical information portals and service integration tools. Users are authorized to explore our solutions portfolios, interact with form elements, and initiate contact pipelines. Any unauthorized extraction, security scanning, vulnerability sniffing, or computational overloading of our network servers is strictly prohibited.</p>
+                    
+                    <h3>2. Intellectual and Asset Protection</h3>
+                    <p>All structural designs, custom source codes, layout graphics, particle mechanics, styling sheets, textual assets, and branding names (including "Hyka Solutions") are the exclusive intellectual property of Hyka Solutions and are fully protected under global copyright, trademark, and patents laws.</p>
+                    
+                    <h3>3. Electronic Communications</h3>
+                    <p>By registering requests through our consultation systems, you consent to receive electronic alerts and project scoping reports from our solutions architecture network, primarily originating from <a href="mailto:contact@hykasolutions.software">contact@hykasolutions.software</a>. You may opt out of future scheduling lists at any time.</p>
+
+                    <h3>4. Disclaimer and Boundaries of Liability</h3>
+                    <p>Hyka Solutions provides this website and its information "as is" without representation or warranty of any kind. While we guarantee robust hosting configurations, we do not declare that this server network is continuously immune to transient technical latency. Hyka Solutions shall not be liable for any direct or indirect operational overheads arising out of your access to our public web systems.</p>
+
+                    <h3>5. Governing Juridical Framework</h3>
+                    <p>These terms and all related interactions are governed exclusively by the laws of the Commonwealth of Massachusetts, United States, without regard to conflict of law principles. Any litigation must be presented in the competent courts located in Boston, MA.</p>
+
+                    <h3>6. Clarifications</h3>
+                    <p>For clarification regarding our intellectual properties, technical scopes, or platform service guidelines, reach out to our legal representatives directly at <a href="mailto:contact@hykasolutions.software">contact@hykasolutions.software</a>.</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- MAIN INTERACTIVE FOOTER -->
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#home" class="logo footer-logo">
+                    <span class="logo-accent">Hyka</span> Solutions
+                </a>
+                <p class="footer-desc">Architecting robust digital infrastructure, high-fidelity software platforms, and cognitive intelligence systems to propel forward-thinking global businesses.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="LinkedIn Profile" class="social-link">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="social-icon"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                    </a>
+                    <a href="#" aria-label="GitHub Repository" class="social-link">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="social-icon"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                    </a>
+                    <a href="#" aria-label="Twitter Feed" class="social-link">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="social-icon"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-links-col">
+                <h4 class="footer-title">Expertise</h4>
+                <ul class="footer-links">
+                    <li><a href="#services">Software Engineering</a></li>
+                    <li><a href="#services">AI & Machine Learning</a></li>
+                    <li><a href="#services">Cloud Infrastructure</a></li>
+                    <li><a href="#services">Cybersecurity Systems</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links-col">
+                <h4 class="footer-title">Company</h4>
+                <ul class="footer-links">
+                    <li><a href="#about">About Hyka</a></li>
+                    <li><a href="#about">Our Core Values</a></li>
+                    <li><a href="#contact">Inquiries & Contact</a></li>
+                    <li><a href="mailto:contact@hykasolutions.software">Careers</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links-col">
+                <h4 class="footer-title">Get in Touch</h4>
+                <ul class="footer-links contact-info-links">
+                    <li>
+                        <span class="footer-contact-item">
+                            <span class="icon">&#9993;</span>
+                            <a href="mailto:contact@hykasolutions.software">contact@hykasolutions.software</a>
+                        </span>
+                    </li>
+                    <li>
+                        <span class="footer-contact-item">
+                            <span class="icon">&#128338;</span>
+                            <span>Mon - Fri: 9am - 6pm EST</span>
+                        </span>
+                    </li>
+                    <li>
+                        <span class="footer-contact-item">
+                            <span class="icon">&#128205;</span>
+                            <span>Boston, MA, USA</span>
+                        </span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container footer-bottom-container">
+                <p class="copyright">&copy; 2026 Hyka Solutions. All rights reserved.</p>
+                <div class="legal-links">
+                    <a href="#privacy" class="footer-legal-link">Privacy Policy</a>
+                    <span class="divider">|</span>
+                    <a href="#terms" class="footer-legal-link">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- DYNAMIC FORM SUCCESS POPUP NOTIFICATION -->
+    <div id="success-notification" class="success-notification-overlay hide">
+        <div class="success-card glassmorphic">
+            <div class="success-icon-box">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="success-check"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            </div>
+            <h3 class="success-title">Transmission Successful</h3>
+            <p class="success-message">Your consultation request has been validated and compiled. A solutions engineer from our team will initiate scoping at <strong id="success-email-display">your email</strong> shortly.</p>
+            <button id="success-close-btn" class="btn btn-primary btn-sm">Confirm</button>
+        </div>
+    </div>
+
+    <!-- Core Logic Execution Script -->
+    <script src="app.js"></script>
+</body>
+</html>
